@@ -17,4 +17,4 @@ Quik AI phát triển trợ lý AI và công cụ tự động hóa cho công vi
 
 Đây là hồ sơ GitHub của Quik AI, nơi tập hợp các dự án và tài liệu kỹ thuật mà trung tâm công bố. Khi báo lỗi cho một dự án, hãy mô tả cách tái hiện và loại bỏ dữ liệu cá nhân hoặc thông tin nội bộ khỏi ví dụ.
 
-[Xem website Quik AI](https://quikai.com.vn/) · [Xem các kho mã công khai](https://github.com/orgs/Quik-AI-VN/repositories)
+[Website Quik AI](https://quikai.com.vn/#main) · [YouTube Quik AI](https://www.youtube.com/@QuikAICenterOfficial) · [Xem các kho mã công khai](https://github.com/orgs/Quik-AI-VN/repositories)(https://github.com/orgs/Quik-AI-VN/repositories)
