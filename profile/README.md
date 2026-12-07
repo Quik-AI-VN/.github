@@ -3,6 +3,8 @@
 **Trung tâm AI trực thuộc Vinatti**  
 *Vinatti’s applied AI center*
 
+[**Dự án và tài nguyên kỹ thuật →**](https://quik-ai-vn.github.io/)
+
 Quik AI phát triển trợ lý AI và công cụ tự động hóa cho công việc hằng ngày, từ khai thác tri thức nội bộ đến hỗ trợ họp và vận hành.
 
 ## Sản phẩm và tài nguyên
